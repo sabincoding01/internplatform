@@ -12,10 +12,12 @@ class Opportunity(models.Model):
     )
 
     description = models.TextField()
+    salary_info = models.CharField(max_length = 6, blank="True")
     location = models.CharField(max_length=100)
     deadline = models.DateField()
     is_active = models.BooleanField(default=True)
     created_at = models.DateTimeField(auto_now_add=True)
+
 
     def __str__(self):
         return self.title
