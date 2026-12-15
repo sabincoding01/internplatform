@@ -19,6 +19,3 @@ class Opportunity(models.Model):
 
     def __str__(self):
         return self.title
-
-
-
